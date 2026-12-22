@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "note",
+    "slug": "note",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "note",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/icon.png"
+      },
+      "package": "com.luiz3264.note"
+    }
+  }
+}
